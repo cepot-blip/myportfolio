@@ -105,7 +105,7 @@ export function Work() {
       <div className="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
         <h2 className="text-3xl font-medium tracking-tight sm:text-4xl">Selected work</h2>
         <p className="max-w-md text-muted-foreground">
-          Production systems I designed and built, most of them as the only engineer. Internal apps link to their sign-in page.
+          Production systems I designed and built, most of them as the only engineer. Internal apps are shown without links.
         </p>
       </div>
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
