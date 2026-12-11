@@ -132,7 +132,7 @@ export const projects: Project[] = [
       "Dashboard on top of the replica: bank mutation ingestion with duplicate detection, deposit tickets, and live updates.",
     points: ["Duplicate detection on bank narratives", "WebSocket live updates", "Daily backups, archiving, retention jobs"],
     stack: ["Express", "TypeScript", "Prisma", "Next.js", "WebSocket"],
-    readout: [["ingest", "bank mutations"], ["dedupe", "identical bank narrative"], ["live", "WebSocket updates"], ["backup", "daily, with retention"]],
+    image: "/projects/deposit.jpg",
     access: "Login required",
   },
   {
