@@ -45,24 +45,24 @@ const logos = [
 export function Stack() {
   return (
     <section id="stack" className="scroll-mt-16 py-20">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 className="text-3xl font-medium tracking-tight sm:text-4xl">Stack</h2>
-        <p className="mt-4 max-w-xl text-muted-foreground">Tools I use every day to ship and run production software.</p>
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[1fr_2fr] lg:gap-12">
+        <div>
+          <h2 className="text-3xl font-medium tracking-tight sm:text-4xl">Stack</h2>
+          <p className="mt-4 max-w-sm text-muted-foreground">Tools I use every day to ship and run production software.</p>
+        </div>
+
+        <dl className="divide-y divide-border border-y border-border">
+          {skillGroups.map((g) => (
+            <div key={g.title} className="grid gap-1 py-4 sm:grid-cols-[112px_1fr] sm:gap-6">
+              <dt className="font-mono text-sm text-muted-foreground">{g.title.toLowerCase()}</dt>
+              <dd className="text-sm leading-relaxed">{g.items.join(", ")}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
 
-      <div className="mt-10 text-muted-foreground">
-        <LogoLoop logos={logos} speed={60} logoHeight={36} gap={56} pauseOnHover fadeOut ariaLabel="Technologies" />
-      </div>
-
-      <div className="mx-auto mt-12 max-w-6xl px-4 sm:px-6">
-      <div className="grid gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
-        {skillGroups.map((g) => (
-          <div key={g.title} className="bg-background p-6">
-            <h3 className="font-medium">{g.title}</h3>
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{g.items.join(", ")}</p>
-          </div>
-        ))}
-      </div>
+      <div className="mt-16 text-muted-foreground/70">
+        <LogoLoop logos={logos} speed={40} logoHeight={28} gap={56} pauseOnHover fadeOut ariaLabel="Technologies" />
       </div>
     </section>
   );

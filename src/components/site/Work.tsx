@@ -41,7 +41,7 @@ function Preview({ p }: { p: Project }) {
     <div className={cn(frame, "flex h-56 flex-col justify-end p-5")}>
       <dl className="space-y-2 font-mono text-[13px]">
         {p.readout?.map(([k, v]) => (
-          <div key={k} className="grid grid-cols-[88px_1fr] gap-3">
+          <div key={k} className="grid grid-cols-[112px_1fr] gap-3">
             <dt className="text-muted-foreground">{k}</dt>
             <dd className="text-foreground/90">{v}</dd>
           </div>
@@ -73,10 +73,13 @@ function ProjectCard({ p, className }: { p: Project; className?: string }) {
             ))}
           </ul>
         )}
-        <p className="mt-auto flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 pt-2 font-mono text-xs text-muted-foreground">
-          <span>{p.stack.join(" · ")}</span>
-          <span>{p.access}</span>
-        </p>
+        <div className="mt-auto space-y-1 pt-2 font-mono text-xs text-muted-foreground">
+          <p>{p.stack.join(" · ")}</p>
+          <p className="flex items-center gap-2">
+            {p.url && <span className="size-1.5 rounded-full bg-live" />}
+            {p.access}
+          </p>
+        </div>
       </div>
     </>
   );
