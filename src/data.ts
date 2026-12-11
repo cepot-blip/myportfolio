@@ -6,6 +6,7 @@ export const profile = {
   whatsapp: "https://wa.me/6289644641134?text=Hello%20Mohamad%20Prihartono",
   linkedin: "https://www.linkedin.com/in/mohamad-prihartono-a73a23233/",
   github: "https://github.com/cepot-blip",
+  medium: "https://medium.com/@prihartonomuhamad",
   cv: "/Mohamad-Prihartono-CV.pdf",
   summary:
     "I build and ship production software end-to-end: database design, APIs, web and mobile apps, infrastructure, and CI/CD. For the past two years I have been the sole engineer behind a multi-tenant HRIS, attendance, and payroll SaaS platform.",
@@ -207,4 +208,12 @@ export const skillGroups = [
   { title: "Mobile", items: ["React Native", "Flutter", "Firebase Cloud Messaging", "Biometric auth"] },
   { title: "Infra", items: ["GitHub Actions", "Linux", "Nginx", "PM2", "Cloudflare", "Google Cloud", "Vercel"] },
   { title: "Testing", items: ["Jest", "Supertest", "Postman"] },
+];
+
+const m = "https://medium.com/@prihartonomuhamad/";
+export const posts = [
+  { date: "Mar 2025", title: "Building a WebSocket with Go for live chat", lang: "EN", url: m + "building-a-websocket-with-golang-for-live-chat-0170dfe486cb" },
+  { date: "Aug 2024", title: "Tutorial modern JS dengan Node.js", lang: "ID", url: m + "tutorial-modern-js-dengan-nodejs-cf73e3ff7b61" },
+  { date: "Apr 2024", title: "Compressed image processing in Go with OpenCV", lang: "EN", url: m + "tutorial-for-compressed-image-processing-in-golang-using-open-cv-a40c17a28f57" },
+  { date: "2023 to 2024", title: "A full REST API with Express, Prisma, MySQL, and Postman, in three parts", lang: "EN", url: m + "building-full-rest-api-with-express-js-prisma-mysql-postman-for-testing-api-1-3-6069135c5d28" },
 ];

@@ -3,6 +3,7 @@ import { Experience } from "@/components/site/Experience";
 import { Hero } from "@/components/site/Hero";
 import { Navbar } from "@/components/site/Navbar";
 import { Stack } from "@/components/site/Stack";
+import { Writing } from "@/components/site/Writing";
 import { Work } from "@/components/site/Work";
 import { useTheme } from "@/hooks/use-theme";
 
@@ -16,6 +17,7 @@ export default function App() {
         <Work />
         <Experience />
         <Stack />
+        <Writing />
         <Contact />
       </main>
     </div>

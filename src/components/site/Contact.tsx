@@ -1,5 +1,5 @@
 import { ArrowUpRight, Mail } from "lucide-react";
-import { FaGithub, FaLinkedin, FaWhatsapp } from "react-icons/fa6";
+import { FaGithub, FaLinkedin, FaMedium, FaWhatsapp } from "react-icons/fa6";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { profile } from "@/data";
@@ -7,6 +7,7 @@ import { profile } from "@/data";
 const channels = [
   { label: "LinkedIn", value: "mohamad-prihartono", href: profile.linkedin, icon: FaLinkedin },
   { label: "GitHub", value: "cepot-blip", href: profile.github, icon: FaGithub },
+  { label: "Medium", value: "@prihartonomuhamad", href: profile.medium, icon: FaMedium },
   { label: "WhatsApp", value: "+62 896 4464 1134", href: profile.whatsapp, icon: FaWhatsapp },
 ];
 
@@ -17,7 +18,7 @@ export function Contact() {
         <div>
           <h2 className="text-4xl font-medium tracking-tight sm:text-5xl">Open to remote full stack roles</h2>
           <p className="mt-4 max-w-md text-muted-foreground">
-            I reply to email within a day. LinkedIn and WhatsApp work too.
+            I reply to email within a day. LinkedIn, Medium, and WhatsApp work too.
           </p>
           <a href={`mailto:${profile.email}`} className={cn(buttonVariants({ size: "lg" }), "mt-8 h-11 max-w-full px-5")}>
             <Mail className="size-4" /> <span className="truncate">{profile.email}</span>
