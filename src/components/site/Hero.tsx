@@ -39,10 +39,10 @@ export function Hero({ theme }: { theme: "light" | "dark" }) {
           animateBy="words"
           direction="top"
           delay={120}
-          className="text-5xl leading-[1.05] font-semibold tracking-tight sm:text-7xl lg:text-8xl"
+          className="text-5xl leading-[1.05] font-medium tracking-tight sm:text-7xl lg:text-8xl"
         />
         <p className="mt-3 text-2xl font-medium tracking-tight text-muted-foreground sm:text-3xl">
-          {profile.role}. TypeScript, React, Node.js.
+          Full stack engineer building HR, payroll, and data systems
         </p>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">{profile.summary}</p>
 
@@ -65,7 +65,7 @@ export function Hero({ theme }: { theme: "light" | "dark" }) {
           {stats.map((s) => (
             <div key={s.label} className="bg-background/90 p-5 backdrop-blur-sm">
               <dt className="sr-only">{s.label}</dt>
-              <dd className="text-3xl font-semibold tracking-tight sm:text-4xl">
+              <dd className="text-3xl font-medium tracking-tight tabular-nums sm:text-4xl">
                 <CountUp to={s.value} duration={1.6} />
                 {s.suffix}
               </dd>

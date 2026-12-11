@@ -26,7 +26,7 @@ export type Project = {
   url?: string;
   image?: string;
   imageKind?: "desktop" | "phone";
-  modules?: string[];
+  readout?: [string, string][];
   access: "Public" | "Internal" | "Login required" | "App Store & Play Store" | "On-premise";
   featured?: boolean;
 };
@@ -46,7 +46,6 @@ export const projects: Project[] = [
     url: "https://erp.orbittech.id",
     access: "Login required",
     featured: true,
-    modules: ["Payroll", "Payslips", "Attendance", "Roster & shifts", "Leave & overtime", "Recruitment", "Onboarding", "KPI reviews", "Contracts", "Approvals", "Reimbursement", "Assets"],
   },
   {
     title: "HR Portal (PWA)",
@@ -73,6 +72,7 @@ export const projects: Project[] = [
       "React Query cache, offline-aware networking",
     ],
     stack: ["React Native", "TypeScript", "React Query", "NativeWind", "Firebase"],
+    readout: [["ios", "App Store"], ["android", "Google Play"], ["login", "Face ID, fingerprint"], ["attendance", "GPS geofence, QR scan"]],
     access: "App Store & Play Store",
   },
   {
@@ -126,6 +126,7 @@ export const projects: Project[] = [
       "Runs as a Windows service",
     ],
     stack: ["Node.js", "SQL Server", "MySQL", "Windows Services"],
+    readout: [["source", "SQL Server, on-premise"], ["target", "MySQL, cloud"], ["tables", "44 replicated"], ["mode", "Change Tracking, Service Broker"]],
     access: "On-premise",
   },
   {
@@ -135,6 +136,7 @@ export const projects: Project[] = [
     points: ["Duplicate detection on bank narratives", "WebSocket live updates", "Daily backups, archiving, retention jobs"],
     stack: ["Express", "TypeScript", "Prisma", "Next.js", "WebSocket"],
     url: "https://deposit.orbittech.id",
+    readout: [["ingest", "bank mutations"], ["dedupe", "identical bank narrative"], ["live", "WebSocket updates"], ["backup", "daily, with retention"]],
     access: "Login required",
   },
   {
@@ -146,6 +148,7 @@ export const projects: Project[] = [
       "Packaged as licensed Windows executables (Node.js SEA)",
     ],
     stack: ["Node.js", "SQL Server", "SQLite", "Jest"],
+    readout: [["multi-otomax", "master to branch servers, per-server markup"], ["uptobit", "price and status to Digiflazz"], ["openh2h", "price and status to OpenH2H"], ["runtime", "Windows executable, SQLite queue"]],
     access: "On-premise",
   },
 ];

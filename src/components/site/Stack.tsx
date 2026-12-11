@@ -46,19 +46,19 @@ export function Stack() {
   return (
     <section id="stack" className="scroll-mt-16 py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">Stack</h2>
+        <h2 className="text-3xl font-medium tracking-tight sm:text-4xl">Stack</h2>
         <p className="mt-4 max-w-xl text-muted-foreground">Tools I use every day to ship and run production software.</p>
       </div>
 
       <div className="mt-10 text-muted-foreground">
-        <LogoLoop logos={logos} speed={60} logoHeight={36} gap={56} pauseOnHover scaleOnHover fadeOut ariaLabel="Technologies" />
+        <LogoLoop logos={logos} speed={60} logoHeight={36} gap={56} pauseOnHover fadeOut ariaLabel="Technologies" />
       </div>
 
       <div className="mx-auto mt-12 max-w-6xl px-4 sm:px-6">
       <div className="grid gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
         {skillGroups.map((g) => (
           <div key={g.title} className="bg-background p-6">
-            <h3 className="font-semibold">{g.title}</h3>
+            <h3 className="font-medium">{g.title}</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{g.items.join(", ")}</p>
           </div>
         ))}
